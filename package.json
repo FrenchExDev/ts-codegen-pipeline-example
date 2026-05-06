@@ -1,0 +1,43 @@
+{
+  "name": "@frenchexdev/sourcegen-example",
+  "version": "0.0.1",
+  "description": "Industrial-grade multi-stage codegen demo: @Module × @Entity × @StateMachine weaving across 10 stages with 3-iteration fixpoint convergence. Validates @frenchexdev/ts-codegen-pipeline end-to-end.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js", "default": "./dist/index.js" }
+  },
+  "dependencies": {
+    "@frenchexdev/ts-codegen-pipeline": "workspace:*",
+    "@frenchexdev/requirements-core": "workspace:*",
+    "@frenchexdev/requirements-styles": "workspace:*",
+    "ts-morph": "^24.0.0"
+  },
+  "peerDependencies": {
+    "typescript": ">=5.4"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "@vitest/coverage-v8": "catalog:",
+    "tsx": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run --coverage",
+    "test:watch": "vitest",
+    "sourcegen": "npx tsx node_modules/@frenchexdev/ts-codegen-pipeline/src/bin/sourcegen.ts run --config sourcegen.config.ts",
+    "sourcegen:verify": "npx tsx node_modules/@frenchexdev/ts-codegen-pipeline/src/bin/sourcegen.ts verify --config sourcegen.config.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
+    "dist/**/*.d.ts.map",
+    "generated/**/*.ts"
+  ],
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "Stéphane Erard <stephane.erard@gmail.com> (https://serard.dev)"
+}
