@@ -1,9 +1,9 @@
 import { FeatureTest, Verifies } from '@frenchexdev/requirements-core';
 import { expect } from 'vitest';
 import { runFixpoint } from '@frenchexdev/ts-codegen-pipeline';
-import { FsmStatesGeneratorFeature } from '../../requirements/features/fsm-states-generator.feature.js';
-import { FsmStatesGenerator } from '../../src/generators/40-fsm-states.js';
-import { makeIndustrialSandbox } from '../helpers/industrial-sandbox.js';
+import { FsmStatesGeneratorFeature } from '../../requirements/features/fsm-states-generator.feature';
+import { FsmStatesGenerator } from '../../src/generators/40-fsm-states';
+import { makeIndustrialSandbox } from '../helpers/industrial-sandbox';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 

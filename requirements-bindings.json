@@ -1,0 +1,229 @@
+{
+  "SGE-DETERMINISM-VERIFIABILITY": {},
+  "SGE-ENTITY-SCAFFOLDING": {},
+  "SGE-FSM-TYPED-DISPATCH": {},
+  "SGE-GEN-ENTITY-DTO": {
+    "entityDtoEmitsPerEntity": [
+      {
+        "file": "src/generators/30-entity-dto.ts",
+        "symbol": "EntityDtoGenerator"
+      }
+    ],
+    "entityDtoUsesDistributiveOmitForCreateInput": [
+      {
+        "file": "src/generators/30-entity-dto.ts",
+        "symbol": "EntityDtoGenerator"
+      }
+    ]
+  },
+  "SGE-GEN-ENTITY-MAPPER": {
+    "entityMapperEmitsPerEntity": [
+      {
+        "file": "src/generators/30-entity-dto.ts",
+        "symbol": "EntityDtoGenerator"
+      },
+      {
+        "file": "src/generators/50-entity-mapper.ts",
+        "symbol": "EntityMapperGenerator"
+      }
+    ],
+    "entityMapperSkipsWhenDtoMissing": [
+      {
+        "file": "src/generators/50-entity-mapper.ts",
+        "symbol": "EntityMapperGenerator"
+      }
+    ]
+  },
+  "SGE-GEN-ENTITY-REGISTRY": {
+    "entityRegistrySkipsWhenNoRepositoriesPresent": [
+      {
+        "file": "src/generators/00-entity-registry.ts",
+        "symbol": "EntityRegistryGenerator"
+      }
+    ]
+  },
+  "SGE-GEN-ENTITY-REPOSITORY": {
+    "entityRepositoryEmitsPerEntity": [
+      {
+        "file": "src/generators/20-entity-repository.ts",
+        "symbol": "EntityRepositoryGenerator"
+      }
+    ],
+    "entityRepositoryImportsKeyFromDto": [
+      {
+        "file": "src/generators/20-entity-repository.ts",
+        "symbol": "EntityRepositoryGenerator"
+      }
+    ]
+  },
+  "SGE-GEN-ENTITY-VALIDATOR": {
+    "entityValidatorEmitsPerEntity": [
+      {
+        "file": "src/generators/30-entity-dto.ts",
+        "symbol": "EntityDtoGenerator"
+      },
+      {
+        "file": "src/generators/40-fsm-states.ts",
+        "symbol": "FsmStatesGenerator"
+      },
+      {
+        "file": "src/generators/60-entity-validator.ts",
+        "symbol": "EntityValidatorGenerator"
+      }
+    ],
+    "entityValidatorWarnsOnDanglingLifecycle": [
+      {
+        "file": "src/generators/30-entity-dto.ts",
+        "symbol": "EntityDtoGenerator"
+      },
+      {
+        "file": "src/generators/60-entity-validator.ts",
+        "symbol": "EntityValidatorGenerator"
+      }
+    ]
+  },
+  "SGE-GEN-FSM-DISPATCHER": {
+    "fsmDispatcherEmitsPerFsm": [
+      {
+        "file": "src/generators/40-fsm-states.ts",
+        "symbol": "FsmStatesGenerator"
+      },
+      {
+        "file": "src/generators/70-fsm-dispatcher.ts",
+        "symbol": "FsmDispatcherGenerator"
+      }
+    ],
+    "fsmDispatcherSkipsWhenStatesMissing": [
+      {
+        "file": "src/generators/70-fsm-dispatcher.ts",
+        "symbol": "FsmDispatcherGenerator"
+      }
+    ]
+  },
+  "SGE-GEN-FSM-STATES": {
+    "fsmStatesDiscriminatedUnionShape": [
+      {
+        "file": "src/generators/40-fsm-states.ts",
+        "symbol": "FsmStatesGenerator"
+      }
+    ],
+    "fsmStatesEmitsPerFsm": [
+      {
+        "file": "src/generators/40-fsm-states.ts",
+        "symbol": "FsmStatesGenerator"
+      }
+    ]
+  },
+  "SGE-GEN-INDEX-BARREL": {
+    "indexBarrelExcludesSelfReference": [
+      {
+        "file": "src/generators/99-index-barrel.ts",
+        "symbol": "IndexBarrelGenerator"
+      }
+    ]
+  },
+  "SGE-GEN-MODULE-SCAN": {
+    "moduleScanEmitsPerModuleManifest": [
+      {
+        "file": "src/generators/10-module-scan.ts",
+        "symbol": "ModuleScanGenerator"
+      }
+    ],
+    "moduleScanLiteralTupleShape": [
+      {
+        "file": "src/generators/10-module-scan.ts",
+        "symbol": "ModuleScanGenerator"
+      }
+    ]
+  },
+  "SGE-GEN-MODULE-WIRING": {
+    "moduleWiringDetectsCyclesAndAborts": [
+      {
+        "file": "src/generators/10-module-scan.ts",
+        "symbol": "ModuleScanGenerator"
+      },
+      {
+        "file": "src/generators/80-module-wiring.ts",
+        "symbol": "ModuleWiringGenerator"
+      }
+    ],
+    "moduleWiringEmitsAggregateGraph": [
+      {
+        "file": "src/generators/10-module-scan.ts",
+        "symbol": "ModuleScanGenerator"
+      },
+      {
+        "file": "src/generators/80-module-wiring.ts",
+        "symbol": "ModuleWiringGenerator"
+      }
+    ]
+  },
+  "SGE-INDUSTRIAL-WEAVING": {},
+  "SGE-MODULE-WIRING": {},
+  "SGE-SCAN-ENTITIES": {
+    "groupsFieldDecoratorsToOwnerEntity": [
+      {
+        "file": "src/generators/shared/scan-entities.ts",
+        "symbol": "scanEntities"
+      }
+    ],
+    "rejectsNonEntityKindHits": [
+      {
+        "file": "src/generators/shared/scan-entities.ts",
+        "symbol": "scanEntities"
+      }
+    ],
+    "returnsEmptyArrayOnEmptyProject": [
+      {
+        "file": "src/generators/shared/scan-entities.ts",
+        "symbol": "scanEntities"
+      }
+    ],
+    "returnsEntitiesSortedByClassName": [
+      {
+        "file": "src/generators/shared/scan-entities.ts",
+        "symbol": "scanEntities"
+      }
+    ]
+  },
+  "SGE-SCAN-FSMS": {
+    "extractsStatesWithInitialAndTerminalFlags": [
+      {
+        "file": "src/generators/shared/scan-fsms.ts",
+        "symbol": "scanFsms"
+      }
+    ],
+    "extractsTransitionsWithPayloadFromMethodParameters": [
+      {
+        "file": "src/generators/shared/scan-fsms.ts",
+        "symbol": "scanFsms"
+      }
+    ],
+    "scanFsmsReturnsEmptyOnEmptyProject": [
+      {
+        "file": "src/generators/shared/scan-fsms.ts",
+        "symbol": "scanFsms"
+      }
+    ]
+  },
+  "SGE-SCAN-MODULES": {
+    "mergesAndSortsProvidesAndRequires": [
+      {
+        "file": "src/generators/shared/scan-modules.ts",
+        "symbol": "scanModules"
+      }
+    ],
+    "returnsModulesSortedByArgsName": [
+      {
+        "file": "src/generators/shared/scan-modules.ts",
+        "symbol": "scanModules"
+      }
+    ],
+    "scanModulesReturnsEmptyOnEmptyProject": [
+      {
+        "file": "src/generators/shared/scan-modules.ts",
+        "symbol": "scanModules"
+      }
+    ]
+  }
+}

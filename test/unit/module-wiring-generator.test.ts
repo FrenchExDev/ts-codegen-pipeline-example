@@ -1,10 +1,10 @@
 import { FeatureTest, Verifies } from '@frenchexdev/requirements-core';
 import { expect } from 'vitest';
 import { runFixpoint } from '@frenchexdev/ts-codegen-pipeline';
-import { ModuleWiringGeneratorFeature } from '../../requirements/features/module-wiring-generator.feature.js';
-import { ModuleScanGenerator } from '../../src/generators/10-module-scan.js';
-import { ModuleWiringGenerator } from '../../src/generators/80-module-wiring.js';
-import { makeIndustrialSandbox } from '../helpers/industrial-sandbox.js';
+import { ModuleWiringGeneratorFeature } from '../../requirements/features/module-wiring-generator.feature';
+import { ModuleScanGenerator } from '../../src/generators/10-module-scan';
+import { ModuleWiringGenerator } from '../../src/generators/80-module-wiring';
+import { makeIndustrialSandbox } from '../helpers/industrial-sandbox';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 

@@ -1,9 +1,9 @@
 import { FeatureTest, Verifies } from '@frenchexdev/requirements-core';
 import { expect } from 'vitest';
 import { runFixpoint } from '@frenchexdev/ts-codegen-pipeline';
-import { EntityRepositoryGeneratorFeature } from '../../requirements/features/entity-repository-generator.feature.js';
-import { EntityRepositoryGenerator } from '../../src/generators/20-entity-repository.js';
-import { makeIndustrialSandbox } from '../helpers/industrial-sandbox.js';
+import { EntityRepositoryGeneratorFeature } from '../../requirements/features/entity-repository-generator.feature';
+import { EntityRepositoryGenerator } from '../../src/generators/20-entity-repository';
+import { makeIndustrialSandbox } from '../helpers/industrial-sandbox';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 

@@ -2,8 +2,8 @@ import { FeatureTest, Verifies } from '@frenchexdev/requirements-core';
 import { expect } from 'vitest';
 import * as ts from 'typescript';
 import { runFixpoint } from '@frenchexdev/ts-codegen-pipeline';
-import { ModuleWiringFeature } from '../../requirements/features/module-wiring.feature.js';
-import { makeIndustrialSandbox, DEFAULT_INPUT_FILES } from '../helpers/industrial-sandbox.js';
+import { ModuleWiringFeature } from '../../requirements/features/module-wiring.feature';
+import { makeIndustrialSandbox, DEFAULT_INPUT_FILES } from '../helpers/industrial-sandbox';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 

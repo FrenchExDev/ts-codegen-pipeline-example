@@ -1,0 +1,1 @@
+{"version":3,"file":"99-index-barrel.d.ts","sourceRoot":"","sources":["../../src/generators/99-index-barrel.ts"],"names":[],"mappings":"AAAA,OAAO,EAGL,KAAK,iBAAiB,EACtB,KAAK,gBAAgB,EACrB,KAAK,eAAe,EACrB,MAAM,kCAAkC,CAAC;AAE1C;;;;;GAKG;AACH,qBAAa,oBAAqB,YAAW,eAAe;IAC1D,QAAQ,CAAC,EAAE,qBAAqB;IAE1B,OAAO,CAAC,GAAG,EAAE,iBAAiB,GAAG,OAAO,CAAC,gBAAgB,CAAC;CA6BjE"}

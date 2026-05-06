@@ -1,9 +1,9 @@
 import { FeatureTest, Verifies } from '@frenchexdev/requirements-core';
 import { expect } from 'vitest';
 import { runFixpoint } from '@frenchexdev/ts-codegen-pipeline';
-import { ModuleScanGeneratorFeature } from '../../requirements/features/module-scan-generator.feature.js';
-import { ModuleScanGenerator } from '../../src/generators/10-module-scan.js';
-import { makeIndustrialSandbox } from '../helpers/industrial-sandbox.js';
+import { ModuleScanGeneratorFeature } from '../../requirements/features/module-scan-generator.feature';
+import { ModuleScanGenerator } from '../../src/generators/10-module-scan';
+import { makeIndustrialSandbox } from '../helpers/industrial-sandbox';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 

@@ -1,0 +1,1 @@
+{"version":3,"file":"10-module-scan.d.ts","sourceRoot":"","sources":["../../src/generators/10-module-scan.ts"],"names":[],"mappings":"AAAA,OAAO,EAGL,KAAK,iBAAiB,EACtB,KAAK,gBAAgB,EACrB,KAAK,eAAe,EACrB,MAAM,kCAAkC,CAAC;AAG1C;;;;;GAKG;AACH,qBAAa,mBAAoB,YAAW,eAAe;IACzD,QAAQ,CAAC,EAAE,oBAAoB;IAEzB,OAAO,CAAC,GAAG,EAAE,iBAAiB,GAAG,OAAO,CAAC,gBAAgB,CAAC;CAiBjE"}

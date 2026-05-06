@@ -1,8 +1,8 @@
 import { FeatureTest, Verifies } from '@frenchexdev/requirements-core';
 import { expect } from 'vitest';
 import { runFixpoint } from '@frenchexdev/ts-codegen-pipeline';
-import { IndustrialWeavingFeature } from '../../requirements/features/industrial-weaving.feature.js';
-import { makeIndustrialSandbox } from '../helpers/industrial-sandbox.js';
+import { IndustrialWeavingFeature } from '../../requirements/features/industrial-weaving.feature';
+import { makeIndustrialSandbox } from '../helpers/industrial-sandbox';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 

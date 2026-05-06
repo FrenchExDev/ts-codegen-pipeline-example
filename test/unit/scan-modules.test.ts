@@ -1,8 +1,8 @@
 import { FeatureTest, Verifies } from '@frenchexdev/requirements-core';
 import { expect } from 'vitest';
-import { ScanModulesFeature } from '../../requirements/features/scan-modules.feature.js';
-import { scanModules } from '../../src/generators/shared/scan-modules.js';
-import { makeInMemoryProject, ATTRIBUTES_INLINE } from '../helpers/in-memory-project.js';
+import { ScanModulesFeature } from '../../requirements/features/scan-modules.feature';
+import { scanModules } from '../../src/generators/shared/scan-modules';
+import { makeInMemoryProject, ATTRIBUTES_INLINE } from '../helpers/in-memory-project';
 
 @FeatureTest(ScanModulesFeature)
 class ScanModulesTests {

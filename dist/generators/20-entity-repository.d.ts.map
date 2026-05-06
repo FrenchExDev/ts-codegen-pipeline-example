@@ -1,0 +1,1 @@
+{"version":3,"file":"20-entity-repository.d.ts","sourceRoot":"","sources":["../../src/generators/20-entity-repository.ts"],"names":[],"mappings":"AAAA,OAAO,EAGL,KAAK,iBAAiB,EACtB,KAAK,gBAAgB,EACrB,KAAK,eAAe,EACrB,MAAM,kCAAkC,CAAC;AAG1C;;;;GAIG;AACH,qBAAa,yBAA0B,YAAW,eAAe;IAC/D,QAAQ,CAAC,EAAE,0BAA0B;IAE/B,OAAO,CAAC,GAAG,EAAE,iBAAiB,GAAG,OAAO,CAAC,gBAAgB,CAAC;CAiBjE"}

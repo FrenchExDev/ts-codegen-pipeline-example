@@ -1,11 +1,11 @@
 import { FeatureTest, Verifies } from '@frenchexdev/requirements-core';
 import { expect } from 'vitest';
 import { runFixpoint } from '@frenchexdev/ts-codegen-pipeline';
-import { EntityValidatorGeneratorFeature } from '../../requirements/features/entity-validator-generator.feature.js';
-import { EntityDtoGenerator } from '../../src/generators/30-entity-dto.js';
-import { FsmStatesGenerator } from '../../src/generators/40-fsm-states.js';
-import { EntityValidatorGenerator } from '../../src/generators/60-entity-validator.js';
-import { makeIndustrialSandbox, DEFAULT_INPUT_FILES } from '../helpers/industrial-sandbox.js';
+import { EntityValidatorGeneratorFeature } from '../../requirements/features/entity-validator-generator.feature';
+import { EntityDtoGenerator } from '../../src/generators/30-entity-dto';
+import { FsmStatesGenerator } from '../../src/generators/40-fsm-states';
+import { EntityValidatorGenerator } from '../../src/generators/60-entity-validator';
+import { makeIndustrialSandbox, DEFAULT_INPUT_FILES } from '../helpers/industrial-sandbox';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 

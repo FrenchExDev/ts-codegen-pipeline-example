@@ -1,9 +1,9 @@
 import { FeatureTest, Verifies } from '@frenchexdev/requirements-core';
 import { expect } from 'vitest';
 import { runFixpoint } from '@frenchexdev/ts-codegen-pipeline';
-import { EntityDtoGeneratorFeature } from '../../requirements/features/entity-dto-generator.feature.js';
-import { EntityDtoGenerator } from '../../src/generators/30-entity-dto.js';
-import { makeIndustrialSandbox } from '../helpers/industrial-sandbox.js';
+import { EntityDtoGeneratorFeature } from '../../requirements/features/entity-dto-generator.feature';
+import { EntityDtoGenerator } from '../../src/generators/30-entity-dto';
+import { makeIndustrialSandbox } from '../helpers/industrial-sandbox';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 

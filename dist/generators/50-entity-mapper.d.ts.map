@@ -1,0 +1,1 @@
+{"version":3,"file":"50-entity-mapper.d.ts","sourceRoot":"","sources":["../../src/generators/50-entity-mapper.ts"],"names":[],"mappings":"AAAA,OAAO,EAGL,KAAK,iBAAiB,EACtB,KAAK,gBAAgB,EACrB,KAAK,eAAe,EACrB,MAAM,kCAAkC,CAAC;AAG1C;;;;;;GAMG;AACH,qBAAa,qBAAsB,YAAW,eAAe;IAC3D,QAAQ,CAAC,EAAE,sBAAsB;IAE3B,OAAO,CAAC,GAAG,EAAE,iBAAiB,GAAG,OAAO,CAAC,gBAAgB,CAAC;CAoBjE"}

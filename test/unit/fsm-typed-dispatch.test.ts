@@ -1,8 +1,8 @@
 import { FeatureTest, Verifies } from '@frenchexdev/requirements-core';
 import { expect } from 'vitest';
 import { runFixpoint } from '@frenchexdev/ts-codegen-pipeline';
-import { FsmTypedDispatchFeature } from '../../requirements/features/fsm-typed-dispatch.feature.js';
-import { makeIndustrialSandbox, DEFAULT_INPUT_FILES } from '../helpers/industrial-sandbox.js';
+import { FsmTypedDispatchFeature } from '../../requirements/features/fsm-typed-dispatch.feature';
+import { makeIndustrialSandbox, DEFAULT_INPUT_FILES } from '../helpers/industrial-sandbox';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 

@@ -1,0 +1,54 @@
+import { findDecorated } from '@frenchexdev/ts-codegen-pipeline';
+/**
+ * Returns every class decorated with `@Module({kind:'module',...})`,
+ * paired with the items aggregated from all `@Provides({kind:'provides',...})`
+ * and modules from `@Requires({kind:'requires',...})` decorators on the same
+ * class. Stacking is supported (multiple @Provides on one class merge).
+ * Output is deterministic: modules sorted by `args.name`.
+ */
+export function scanModules(project) {
+    const providesByClass = new Map();
+    for (const hit of findDecorated(project, 'Provides')) {
+        if (hit.target.kind !== 'class')
+            continue;
+        const args = hit.args;
+        if (args.kind !== 'provides' || !Array.isArray(args.items))
+            continue;
+        const list = providesByClass.get(hit.target.node) ?? [];
+        list.push(...args.items);
+        providesByClass.set(hit.target.node, list);
+    }
+    const requiresByClass = new Map();
+    for (const hit of findDecorated(project, 'Requires')) {
+        if (hit.target.kind !== 'class')
+            continue;
+        const args = hit.args;
+        if (args.kind !== 'requires' || !Array.isArray(args.modules))
+            continue;
+        const list = requiresByClass.get(hit.target.node) ?? [];
+        list.push(...args.modules);
+        requiresByClass.set(hit.target.node, list);
+    }
+    const out = [];
+    for (const hit of findDecorated(project, 'Module')) {
+        if (hit.target.kind !== 'class')
+            continue;
+        const args = hit.args;
+        if (args.kind !== 'module' || typeof args.name !== 'string' || typeof args.version !== 'string')
+            continue;
+        const cls = hit.target.node;
+        const className = cls.getName();
+        if (!className)
+            continue;
+        out.push({
+            className,
+            args: args,
+            provides: [...(providesByClass.get(cls) ?? [])].sort(),
+            requires: [...(requiresByClass.get(cls) ?? [])].sort(),
+            sourceFilePath: cls.getSourceFile().getFilePath(),
+        });
+    }
+    out.sort((a, b) => a.args.name.localeCompare(b.args.name));
+    return out;
+}
+//# sourceMappingURL=scan-modules.js.map

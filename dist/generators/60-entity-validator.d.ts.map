@@ -1,0 +1,1 @@
+{"version":3,"file":"60-entity-validator.d.ts","sourceRoot":"","sources":["../../src/generators/60-entity-validator.ts"],"names":[],"mappings":"AAAA,OAAO,EAGL,KAAK,iBAAiB,EACtB,KAAK,gBAAgB,EACrB,KAAK,eAAe,EACrB,MAAM,kCAAkC,CAAC;AAI1C;;;;;;;;;;;GAWG;AACH,qBAAa,wBAAyB,YAAW,eAAe;IAC9D,QAAQ,CAAC,EAAE,yBAAyB;IAE9B,OAAO,CAAC,GAAG,EAAE,iBAAiB,GAAG,OAAO,CAAC,gBAAgB,CAAC;CA0DjE"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"00-entity-registry.d.ts","sourceRoot":"","sources":["../../src/generators/00-entity-registry.ts"],"names":[],"mappings":"AAAA,OAAO,EAEL,KAAK,iBAAiB,EACtB,KAAK,gBAAgB,EACrB,KAAK,eAAe,EACrB,MAAM,kCAAkC,CAAC;AAG1C;;;;;;;;;;GAUG;AACH,qBAAa,uBAAwB,YAAW,eAAe;IAC7D,QAAQ,CAAC,EAAE,wBAAwB;IAE7B,OAAO,CAAC,GAAG,EAAE,iBAAiB,GAAG,OAAO,CAAC,gBAAgB,CAAC;CAoBjE"}

@@ -1,10 +1,10 @@
 import { FeatureTest, Verifies } from '@frenchexdev/requirements-core';
 import { expect } from 'vitest';
 import { runFixpoint } from '@frenchexdev/ts-codegen-pipeline';
-import { FsmDispatcherGeneratorFeature } from '../../requirements/features/fsm-dispatcher-generator.feature.js';
-import { FsmStatesGenerator } from '../../src/generators/40-fsm-states.js';
-import { FsmDispatcherGenerator } from '../../src/generators/70-fsm-dispatcher.js';
-import { makeIndustrialSandbox } from '../helpers/industrial-sandbox.js';
+import { FsmDispatcherGeneratorFeature } from '../../requirements/features/fsm-dispatcher-generator.feature';
+import { FsmStatesGenerator } from '../../src/generators/40-fsm-states';
+import { FsmDispatcherGenerator } from '../../src/generators/70-fsm-dispatcher';
+import { makeIndustrialSandbox } from '../helpers/industrial-sandbox';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 

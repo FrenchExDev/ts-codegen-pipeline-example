@@ -9,8 +9,8 @@ import {
   type GenerationResult,
   type SourceGenerator,
 } from '@frenchexdev/ts-codegen-pipeline';
-import { DeterminismVerifiabilityFeature } from '../../requirements/features/determinism-verifiability.feature.js';
-import { makeIndustrialSandbox } from '../helpers/industrial-sandbox.js';
+import { DeterminismVerifiabilityFeature } from '../../requirements/features/determinism-verifiability.feature';
+import { makeIndustrialSandbox } from '../helpers/industrial-sandbox';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 

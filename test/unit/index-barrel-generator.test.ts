@@ -1,8 +1,9 @@
 import { FeatureTest, Verifies } from '@frenchexdev/requirements-core';
 import { expect } from 'vitest';
 import { runFixpoint } from '@frenchexdev/ts-codegen-pipeline';
-import { IndexBarrelGeneratorFeature } from '../../requirements/features/index-barrel-generator.feature.js';
-import { makeIndustrialSandbox } from '../helpers/industrial-sandbox.js';
+import { IndexBarrelGeneratorFeature } from '../../requirements/features/index-barrel-generator.feature';
+import { IndexBarrelGenerator } from '../../src/generators/99-index-barrel';
+import { makeIndustrialSandbox } from '../helpers/industrial-sandbox';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 
@@ -28,6 +29,7 @@ class IndexBarrelGeneratorTests {
 
   @Verifies<IndexBarrelGeneratorFeature>('indexBarrelExcludesSelfReference')
   async barrelDoesNotReExportItself() {
+    expect(new IndexBarrelGenerator().id).toBe('99-index.barrel');
     const sb = makeIndustrialSandbox();
     try {
       await runFixpoint(sb.cfg);
